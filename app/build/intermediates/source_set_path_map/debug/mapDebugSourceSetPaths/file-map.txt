@@ -1,0 +1,70 @@
+com.recipe.app-lifecycle-livedata-2.8.7-0 /Users/macbookprom1/.gradle/caches/8.9/transforms/020d54cd786a6753f8dc55ec05f4299c/transformed/lifecycle-livedata-2.8.7/res
+com.recipe.app-appcompat-resources-1.6.1-1 /Users/macbookprom1/.gradle/caches/8.9/transforms/060e132920db3fa8f5d4f7a6233540a9/transformed/appcompat-resources-1.6.1/res
+com.recipe.app-room-ktx-2.6.1-2 /Users/macbookprom1/.gradle/caches/8.9/transforms/061b3c0147516c2b8244e91902a5875e/transformed/room-ktx-2.6.1/res
+com.recipe.app-sqlite-framework-2.4.0-3 /Users/macbookprom1/.gradle/caches/8.9/transforms/0935b379acb57b92cd01545d61b52d83/transformed/sqlite-framework-2.4.0/res
+com.recipe.app-graphics-path-1.0.1-4 /Users/macbookprom1/.gradle/caches/8.9/transforms/0a0bb737632a69f64421fb692720a940/transformed/graphics-path-1.0.1/res
+com.recipe.app-core-runtime-2.2.0-5 /Users/macbookprom1/.gradle/caches/8.9/transforms/0ae559d801dc57f78f4cb39e98810154/transformed/core-runtime-2.2.0/res
+com.recipe.app-core-1.15.0-6 /Users/macbookprom1/.gradle/caches/8.9/transforms/0df89017e34aef4e2055aa5050a5093f/transformed/core-1.15.0/res
+com.recipe.app-animation-core-release-7 /Users/macbookprom1/.gradle/caches/8.9/transforms/0e28997e621c7557777f428db86feb59/transformed/animation-core-release/res
+com.recipe.app-lifecycle-viewmodel-release-8 /Users/macbookprom1/.gradle/caches/8.9/transforms/0e2f1d96e503ad26c5e8f21ab967c74e/transformed/lifecycle-viewmodel-release/res
+com.recipe.app-startup-runtime-1.1.1-9 /Users/macbookprom1/.gradle/caches/8.9/transforms/12e5c8b7a876d1b78a8884f7a3e14db8/transformed/startup-runtime-1.1.1/res
+com.recipe.app-ui-util-release-10 /Users/macbookprom1/.gradle/caches/8.9/transforms/15072442f60a4d779c78a3b95466eb20/transformed/ui-util-release/res
+com.recipe.app-datastore-preferences-release-11 /Users/macbookprom1/.gradle/caches/8.9/transforms/15874c96b6bc3fa2f495a4fa4c12d588/transformed/datastore-preferences-release/res
+com.recipe.app-lifecycle-runtime-release-12 /Users/macbookprom1/.gradle/caches/8.9/transforms/164b843b7a6ffa3837684432e1c290cf/transformed/lifecycle-runtime-release/res
+com.recipe.app-lifecycle-livedata-core-2.8.7-13 /Users/macbookprom1/.gradle/caches/8.9/transforms/20bca76bb5e38feaa250268efd8f38d3/transformed/lifecycle-livedata-core-2.8.7/res
+com.recipe.app-ui-unit-release-14 /Users/macbookprom1/.gradle/caches/8.9/transforms/2337e1403ea9bb2782f3355cbad101ac/transformed/ui-unit-release/res
+com.recipe.app-savedstate-ktx-1.2.1-15 /Users/macbookprom1/.gradle/caches/8.9/transforms/2a2c79392dc777c6c5e55072a86b8a06/transformed/savedstate-ktx-1.2.1/res
+com.recipe.app-activity-1.10.0-16 /Users/macbookprom1/.gradle/caches/8.9/transforms/2aa79589c75c0e491565509bf9c8e109/transformed/activity-1.10.0/res
+com.recipe.app-lifecycle-runtime-ktx-release-17 /Users/macbookprom1/.gradle/caches/8.9/transforms/33a4f7d59453314b3af7eb65564212c2/transformed/lifecycle-runtime-ktx-release/res
+com.recipe.app-ui-graphics-release-18 /Users/macbookprom1/.gradle/caches/8.9/transforms/34f85e7a50fd0d55e2e8cb23ff086cb3/transformed/ui-graphics-release/res
+com.recipe.app-ui-tooling-release-19 /Users/macbookprom1/.gradle/caches/8.9/transforms/41610284471f314e404354cbb357fe70/transformed/ui-tooling-release/res
+com.recipe.app-savedstate-1.2.1-20 /Users/macbookprom1/.gradle/caches/8.9/transforms/472ef98cb583119660acbdb2573f8924/transformed/savedstate-1.2.1/res
+com.recipe.app-material-ripple-release-21 /Users/macbookprom1/.gradle/caches/8.9/transforms/4e461cf70ed37a392606cf4a4b79f125/transformed/material-ripple-release/res
+com.recipe.app-animation-release-22 /Users/macbookprom1/.gradle/caches/8.9/transforms/4edfba00b6aae8736ff982383f3aabb6/transformed/animation-release/res
+com.recipe.app-navigation-runtime-ktx-2.8.5-23 /Users/macbookprom1/.gradle/caches/8.9/transforms/508cb3e3a8962b4b4af0b28d5d974aeb/transformed/navigation-runtime-ktx-2.8.5/res
+com.recipe.app-navigation-common-2.8.5-24 /Users/macbookprom1/.gradle/caches/8.9/transforms/51a92b4f4fdd65882520dabec583525b/transformed/navigation-common-2.8.5/res
+com.recipe.app-ui-release-25 /Users/macbookprom1/.gradle/caches/8.9/transforms/51c60e3aecd877c6209cd4f17825a25d/transformed/ui-release/res
+com.recipe.app-emoji2-1.3.0-26 /Users/macbookprom1/.gradle/caches/8.9/transforms/52fef6a9b8047ee99f7428461acd777f/transformed/emoji2-1.3.0/res
+com.recipe.app-tracing-1.2.0-27 /Users/macbookprom1/.gradle/caches/8.9/transforms/5e00b2c930aa4446beb163f9021fd557/transformed/tracing-1.2.0/res
+com.recipe.app-runtime-saveable-release-28 /Users/macbookprom1/.gradle/caches/8.9/transforms/66e5767149c8c21dfaee90599fbf0da4/transformed/runtime-saveable-release/res
+com.recipe.app-lifecycle-viewmodel-savedstate-2.8.7-29 /Users/macbookprom1/.gradle/caches/8.9/transforms/6a49dc61cc41744bd581cbb78f20f2cf/transformed/lifecycle-viewmodel-savedstate-2.8.7/res
+com.recipe.app-navigation-compose-2.8.5-30 /Users/macbookprom1/.gradle/caches/8.9/transforms/72615d6634a51ae9b2afde63c3e4fe83/transformed/navigation-compose-2.8.5/res
+com.recipe.app-material-release-31 /Users/macbookprom1/.gradle/caches/8.9/transforms/74338b73caf3fa71f2737a82fc164a92/transformed/material-release/res
+com.recipe.app-ui-tooling-data-release-32 /Users/macbookprom1/.gradle/caches/8.9/transforms/76db812ccee3806c8af22952939be9d1/transformed/ui-tooling-data-release/res
+com.recipe.app-lifecycle-viewmodel-ktx-2.8.7-33 /Users/macbookprom1/.gradle/caches/8.9/transforms/79c8c778678b13e5857420eb78603d89/transformed/lifecycle-viewmodel-ktx-2.8.7/res
+com.recipe.app-coil-base-2.7.0-34 /Users/macbookprom1/.gradle/caches/8.9/transforms/815f0c35b96b85e664c01577b21c4ab2/transformed/coil-base-2.7.0/res
+com.recipe.app-hilt-navigation-compose-1.2.0-35 /Users/macbookprom1/.gradle/caches/8.9/transforms/8a5c3e9a10e8777c0e1bfe63c20aae98/transformed/hilt-navigation-compose-1.2.0/res
+com.recipe.app-room-runtime-2.6.1-36 /Users/macbookprom1/.gradle/caches/8.9/transforms/8c0c5b52746310cd9732e7d476d02f62/transformed/room-runtime-2.6.1/res
+com.recipe.app-ui-geometry-release-37 /Users/macbookprom1/.gradle/caches/8.9/transforms/9094aac8a5d9ade3802c984a3636e97a/transformed/ui-geometry-release/res
+com.recipe.app-hilt-navigation-1.2.0-38 /Users/macbookprom1/.gradle/caches/8.9/transforms/9260154b7d7280a6616e0e34a5c00efc/transformed/hilt-navigation-1.2.0/res
+com.recipe.app-fragment-1.5.1-39 /Users/macbookprom1/.gradle/caches/8.9/transforms/9c0735883b5e5786bfd0396a037132ce/transformed/fragment-1.5.1/res
+com.recipe.app-material-icons-core-release-40 /Users/macbookprom1/.gradle/caches/8.9/transforms/a3334906ba233f99cef636c114d458cd/transformed/material-icons-core-release/res
+com.recipe.app-activity-compose-1.10.0-41 /Users/macbookprom1/.gradle/caches/8.9/transforms/a93857febe3eeff175da1fc9b619a4bc/transformed/activity-compose-1.10.0/res
+com.recipe.app-runtime-release-42 /Users/macbookprom1/.gradle/caches/8.9/transforms/ae556035a082fb8aaa6d868985bcfe7e/transformed/runtime-release/res
+com.recipe.app-core-ktx-1.15.0-43 /Users/macbookprom1/.gradle/caches/8.9/transforms/b319bfb3393faa26f68a8b9ba901ebd7/transformed/core-ktx-1.15.0/res
+com.recipe.app-lifecycle-viewmodel-compose-release-44 /Users/macbookprom1/.gradle/caches/8.9/transforms/b5e6249c3d75d0da4d1e57d34ef6437e/transformed/lifecycle-viewmodel-compose-release/res
+com.recipe.app-lifecycle-runtime-compose-release-45 /Users/macbookprom1/.gradle/caches/8.9/transforms/b852c2f11ea2348c27870e0cf375d5b0/transformed/lifecycle-runtime-compose-release/res
+com.recipe.app-foundation-layout-release-46 /Users/macbookprom1/.gradle/caches/8.9/transforms/bb0d209016efb5704ddb558c098ecd68/transformed/foundation-layout-release/res
+com.recipe.app-lifecycle-livedata-core-ktx-2.8.7-47 /Users/macbookprom1/.gradle/caches/8.9/transforms/beb8ff58d3a9c648602530b1e2abc7d2/transformed/lifecycle-livedata-core-ktx-2.8.7/res
+com.recipe.app-material-icons-extended-release-48 /Users/macbookprom1/.gradle/caches/8.9/transforms/c12052a82e2a281893dee215662e52bc/transformed/material-icons-extended-release/res
+com.recipe.app-activity-ktx-1.10.0-49 /Users/macbookprom1/.gradle/caches/8.9/transforms/c72ae693f481429f713c3eca0c733a85/transformed/activity-ktx-1.10.0/res
+com.recipe.app-datastore-core-release-50 /Users/macbookprom1/.gradle/caches/8.9/transforms/c74830c06464d94a914f41e0730508a8/transformed/datastore-core-release/res
+com.recipe.app-material3-release-51 /Users/macbookprom1/.gradle/caches/8.9/transforms/c7c067a18444f6180ebba5a55a8ee80c/transformed/material3-release/res
+com.recipe.app-customview-poolingcontainer-1.0.0-52 /Users/macbookprom1/.gradle/caches/8.9/transforms/d523a26d39b7371b4d293d66e79f0346/transformed/customview-poolingcontainer-1.0.0/res
+com.recipe.app-sqlite-2.4.0-53 /Users/macbookprom1/.gradle/caches/8.9/transforms/d5decabe32260c8de84c6b83d5679b2b/transformed/sqlite-2.4.0/res
+com.recipe.app-ui-tooling-preview-release-54 /Users/macbookprom1/.gradle/caches/8.9/transforms/dbcbf4f2ee093fcac68ce0d7ecbf3cb2/transformed/ui-tooling-preview-release/res
+com.recipe.app-profileinstaller-1.4.0-55 /Users/macbookprom1/.gradle/caches/8.9/transforms/de2056f9c8981665c178984f39d87ca3/transformed/profileinstaller-1.4.0/res
+com.recipe.app-lifecycle-process-2.8.7-56 /Users/macbookprom1/.gradle/caches/8.9/transforms/e0eeb873c23346087c3018f3b140433c/transformed/lifecycle-process-2.8.7/res
+com.recipe.app-navigation-runtime-2.8.5-57 /Users/macbookprom1/.gradle/caches/8.9/transforms/e27072f1269b3f0951c86332fd88e130/transformed/navigation-runtime-2.8.5/res
+com.recipe.app-datastore-release-58 /Users/macbookprom1/.gradle/caches/8.9/transforms/e3720e81411397c4234107c32348b940/transformed/datastore-release/res
+com.recipe.app-navigation-common-ktx-2.8.5-59 /Users/macbookprom1/.gradle/caches/8.9/transforms/e46233aa186a55e2e6335b82baedcdec/transformed/navigation-common-ktx-2.8.5/res
+com.recipe.app-annotation-experimental-1.4.1-60 /Users/macbookprom1/.gradle/caches/8.9/transforms/faae74312dc8552a5a3eb74663f1f993/transformed/annotation-experimental-1.4.1/res
+com.recipe.app-foundation-release-61 /Users/macbookprom1/.gradle/caches/8.9/transforms/fc5ff0f3bcad96033873a1d66852520d/transformed/foundation-release/res
+com.recipe.app-ui-text-release-62 /Users/macbookprom1/.gradle/caches/8.9/transforms/fecaf4dd89a6b252fc4479684db5c079/transformed/ui-text-release/res
+com.recipe.app-pngs-63 /Users/macbookprom1/Documents/MAD II Class/RecipeApp 2/app/build/generated/res/pngs/debug
+com.recipe.app-resValues-64 /Users/macbookprom1/Documents/MAD II Class/RecipeApp 2/app/build/generated/res/resValues/debug
+com.recipe.app-packageDebugResources-65 /Users/macbookprom1/Documents/MAD II Class/RecipeApp 2/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.recipe.app-packageDebugResources-66 /Users/macbookprom1/Documents/MAD II Class/RecipeApp 2/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.recipe.app-debug-67 /Users/macbookprom1/Documents/MAD II Class/RecipeApp 2/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.recipe.app-debug-68 /Users/macbookprom1/Documents/MAD II Class/RecipeApp 2/app/src/debug/res
+com.recipe.app-main-69 /Users/macbookprom1/Documents/MAD II Class/RecipeApp 2/app/src/main/res
